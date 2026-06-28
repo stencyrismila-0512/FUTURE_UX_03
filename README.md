@@ -76,12 +76,6 @@ https://www.figma.com/design/5j2jj9tEboPZXVGVKcrRLd/Design-EventSphere-Dashboard
 
 ---
 
-## 📸 Dashboard Preview
-
-You may add screenshots here.
-
----
-
 ## 📂 Repository
 
 Repository Name:
